@@ -13,7 +13,9 @@ Windows instructions.
 Requirements:  Python installed.
 
 Place the files (recorder.py and app.py) in a folder. Create and activate your development environment by opening up a PowerShell in the folder you placed the .py files and running the commands:
+
 python -m venv .venv
+
 .venv\Scripts\Activate.ps1
 
 Once your environment is active, install the dependency packages by typing the following into PowerShell:
