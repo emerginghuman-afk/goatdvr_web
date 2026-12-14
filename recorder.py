@@ -353,14 +353,6 @@ class Recorder:
             job.message = "Playlist found — capturing…"
             await self._minimize_page(page)
 
-            # Close the model tab once recording has started
-            # (your tests confirm segments continue after the tab is closed)
-            # await asyncio.sleep(20)  # brief grace period for first segments
-            # await page.goto("about:blank")
-            # await asyncio.sleep(0.5)
-            # await page.close()
-            # page = None
-
             ts = time.strftime("%m-%d-%Y_%H-%M-%S")
             base = SAVE_DIR / f"{job.username}_{ts}"
             job.output = str(base.with_suffix(".mp4"))
